@@ -1,0 +1,63 @@
+{
+  "description": "Sample outreach pipeline output showing the structure of a contact discovery + email sequence",
+  "job": {
+    "company": "Dust.tt",
+    "role_title": "Head of Strategy & Operations",
+    "url": "https://jobs.ashbyhq.com/dust/def456",
+    "location": "San Francisco, CA",
+    "archetype": "ops"
+  },
+  "contacts": [
+    {
+      "name": "Stanislas Polu",
+      "title": "CEO & Co-founder",
+      "email": "stan@dust.tt",
+      "linkedin": "https://linkedin.com/in/stanislas-polu",
+      "relevance": "Hiring manager / CEO — role likely reports to him",
+      "channels": ["Email", "LinkedIn"],
+      "custom_line": "Former researcher at OpenAI building GPT-3 — now building the OS for knowledge work.",
+      "score": "LinkedIn-worthy"
+    },
+    {
+      "name": "Gabriel Hubert",
+      "title": "CTO & Co-founder",
+      "email": "gabriel@dust.tt",
+      "linkedin": "https://linkedin.com/in/gabrielhubert",
+      "relevance": "Co-founder — S&O will partner closely with product/eng",
+      "channels": ["Email"],
+      "custom_line": "",
+      "score": "Email-only"
+    }
+  ],
+  "email_sequence_example": {
+    "contact": "Stanislas Polu",
+    "email_1": {
+      "subject": "Growth lead at AI startup -- Strategy & Ops",
+      "body_html": "<p>Hi Stanislas,</p><p>I lead growth at Sumble, an AI GTM startup, and before that was the founding business hire at Pixxel where I built the GTM org from zero to ~$100M ARR. Before that, BCG and Goldman.</p><p>I'm interested in the <a href='https://jobs.ashbyhq.com/dust/def456'>Head of Strategy & Ops</a> role at Dust. The challenge of building operational infrastructure for an AI-native product at this stage is exactly what I want to spend the next few years on.</p><p>Open to a quick call this week?</p><p>Regards,<br><b>Your Name</b><br><a href='https://linkedin.com/in/yourprofile'>LinkedIn</a></p>",
+      "word_count": 87
+    },
+    "email_2": {
+      "subject": "Re: Growth lead at AI startup -- Strategy & Ops",
+      "body_html": "<p>Hi Stanislas,</p><p>One thing I keep thinking about with Dust: the jump from developer tool to enterprise product requires a completely different operational backbone — pricing, onboarding, success measurement, expansion playbooks. At Pixxel I built that from scratch when we went from selling satellite imagery to researchers to selling analytics platforms to Fortune 500 procurement teams.</p><p>What does the internal operations stack look like at Dust right now? Would love to learn more.</p><p>Abhishek</p>",
+      "word_count": 76
+    },
+    "email_3": {
+      "subject": "Re: Growth lead at AI startup -- Strategy & Ops",
+      "body_html": "<p>Hi Stanislas,</p><p>Wanted to follow up one last time. If you're not the right person for this, I'd appreciate a point in the right direction.</p><p>Abhishek</p>",
+      "word_count": 28
+    }
+  },
+  "staging_csv_row": {
+    "first_name": "Stanislas",
+    "last_name": "Polu",
+    "email": "stan@dust.tt",
+    "linkedin_url": "https://linkedin.com/in/stanislas-polu",
+    "company": "Dust.tt",
+    "role_title": "Head of Strategy & Operations",
+    "job_url": "https://jobs.ashbyhq.com/dust/def456",
+    "linkedin_variant": "A",
+    "heyreach_status": "Pushed",
+    "email_status": "Email 1 Sent",
+    "date_added": "2026-03-20"
+  }
+}

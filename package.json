@@ -1,0 +1,31 @@
+{
+  "name": "gtm-agent-os",
+  "version": "1.0.0",
+  "description": "AI-powered GTM agent operating system for Claude Code — discovery, intelligence, outreach, and optimization",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "install-deps": "bash scripts/install-deps.sh"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kriabhishek/gtm-agent-os.git"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-agents",
+    "go-to-market",
+    "crm",
+    "outreach",
+    "job-search",
+    "notion",
+    "mcp"
+  ],
+  "author": "Abhishek Krishnan"
+}

@@ -1,0 +1,71 @@
+{
+  "description": "Sample job-board state file showing the structure of state.json",
+  "state": {
+    "sources": {
+      "ai_operators": {
+        "archive_url": "https://aioperators.substack.com/archive",
+        "last_edition": "Vol. 042",
+        "last_edition_url": "https://aioperators.substack.com/p/vol-042",
+        "last_scraped": "2026-03-20",
+        "cadence": "biweekly"
+      },
+      "ali_rohde": {
+        "archive_url": "https://alirohdejobs.substack.com/archive",
+        "last_edition": "Edition 118",
+        "last_edition_url": "https://alirohdejobs.substack.com/p/edition-118",
+        "last_scraped": "2026-03-18",
+        "cadence": "weekly"
+      },
+      "nextplay": {
+        "last_scraped": "2026-03-20"
+      },
+      "exa": {
+        "query_rotation_index": 2,
+        "last_scraped": "2026-03-20",
+        "queries_run": [
+          ["2026-03-10", "A", 14],
+          ["2026-03-15", "B", 8],
+          ["2026-03-20", "C", 11]
+        ]
+      }
+    },
+    "total_jobs_logged": 187,
+    "last_run": "2026-03-20",
+    "notion_data_source_id": "4dc50dee-5dc9-4a6b-886d-2ee1d1c15397"
+  },
+  "sample_jobs": [
+    {
+      "title": "Founding Growth Lead",
+      "company": "Sphere",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/sphere/abc123",
+      "source": "Ali Rohde",
+      "stage": "Series A",
+      "fit_score": 9,
+      "fit_tier": "High",
+      "fit_notes": "Exact role match (3), Founding-level (3), AI-adjacent fintech (1), SF (1), likely $200K+ (1)"
+    },
+    {
+      "title": "Head of Strategy & Operations",
+      "company": "Dust.tt",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/dust/def456",
+      "source": "AI Operators",
+      "stage": "Series B",
+      "fit_score": 10,
+      "fit_tier": "High",
+      "fit_notes": "Exact S&O match (3), Head-level (3), AI-native Series B (2), SF (1), Series B comp (1)"
+    },
+    {
+      "title": "Business Operations Analyst",
+      "company": "Ramp",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/ramp/ghi789",
+      "source": "Exa",
+      "stage": "Series D+",
+      "fit_score": 4,
+      "fit_tier": "Low",
+      "fit_notes": "Adjacent BizOps (2), Analyst-level (0), Fintech not AI-native (0), NYC (1), Late stage comp (1)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "notion": {
+    "company_pipeline_id": "YOUR_COMPANY_PIPELINE_DATA_SOURCE_ID",
+    "people_pipeline_id": "YOUR_PEOPLE_PIPELINE_DATA_SOURCE_ID",
+    "jobs_pipeline_id": "YOUR_JOBS_PIPELINE_DATA_SOURCE_ID",
+    "investor_db_page_id": ""
+  },
+  "paths": {
+    "data_dir": "~/.gtm-agent-os",
+    "resume_base_template": "",
+    "resume_output_dir": "",
+    "linkedin_export_dir": "",
+    "cold_email_guide": ""
+  },
+  "outreach": {
+    "deepline_api_key": "",
+    "apollo_api_key": "",
+    "heyreach_api_key": "",
+    "heyreach_campaign_id": "",
+    "staging_csv_path": "",
+    "firecrawl_api_key": ""
+  },
+  "email": {
+    "signature_html": "<p>Regards,<br><b>Your Name</b><br><a href=\"https://linkedin.com/in/yourprofile\">LinkedIn</a></p>",
+    "hbs_email": "",
+    "personal_email": ""
+  },
+  "user": {
+    "name": "",
+    "email": "",
+    "phone": "",
+    "linkedin": "",
+    "location": "",
+    "school": "",
+    "background_summary": "Brief description of your professional background for use in recruiter prep and outreach personalization."
+  },
+  "whatsapp": {
+    "digest_chat_jid": ""
+  },
+  "calendar": {
+    "timezone": "America/Los_Angeles",
+    "primary_calendar_id": "primary"
+  }
+}
